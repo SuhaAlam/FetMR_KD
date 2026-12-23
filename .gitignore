@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+workspace/
+results*/
+*.nii
+*.nii.gz
+*.pt
+*.npy
+*.zip

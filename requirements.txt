@@ -1,0 +1,17 @@
+# main environment (Python 3.11)
+torch
+monai
+numpy
+pandas
+scipy
+scikit-learn
+nibabel
+matplotlib
+Pillow
+transformers
+open_clip_torch
+antspyx==0.6.3
+gradio
+
+# VoxTell runs in a separate environment:
+#   conda create -n voxtell python=3.11 && conda activate voxtell && pip install voxtell
